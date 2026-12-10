@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://home-fitness-seniors.vercel.app/sitemap.xml

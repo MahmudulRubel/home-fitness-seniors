@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Home Fitness for Seniors">
+<rect width="64" height="64" rx="14" fill="#8F4218"/>
+<rect x="10" y="28.5" width="44" height="7" rx="3.5" fill="#FBF8F1"/>
+<rect x="13" y="17" width="8" height="30" rx="3" fill="#FBF8F1"/>
+<rect x="43" y="17" width="8" height="30" rx="3" fill="#FBF8F1"/>
+<rect x="6" y="22" width="6" height="20" rx="3" fill="#C99B3F"/>
+<rect x="52" y="22" width="6" height="20" rx="3" fill="#C99B3F"/>
+<path d="M32 41.5c-5.5-4-8-6.8-8-10a4.6 4.6 0 0 1 8-3.2 4.6 4.6 0 0 1 8 3.2c0 3.2-2.5 6-8 10Z" fill="#E4572E"/>
+</svg>
